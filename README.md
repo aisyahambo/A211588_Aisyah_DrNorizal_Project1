@@ -45,4 +45,4 @@ No database, internet or extra setup is needed. Data is kept in the ViewModel wh
 Project 1 VSR (YouTube): https://youtu.be/7srvFIgQTVU
 
 ## Acknowledgement
-Tariff rates are simplified from the TNB domestic tariff (July 2025) for estimation only. AI assistance (Claude) was used to help generate and explain code, fix errors and plan features. The code was studied, tested and modified by the student.
+Tariff rates are simplified from the TNB domestic tariff (July 2025) for estimation only. AI assistance (Claude) was used to help fix errors and plan features. The code was studied, tested and modified by the student.
